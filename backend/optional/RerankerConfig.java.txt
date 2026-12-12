@@ -1,0 +1,13 @@
+OPTIONAL RERANKER (ms-marco-MiniLM-L-6-v2 via ONNX)
+===================================================
+1. Run ./scripts/download-reranker.sh  (puts model.onnx + tokenizer.json in ./models)
+2. Uncomment langchain4j-onnx-scoring in backend/pom.xml
+3. In Orchestrator.agent(...), retrieve 15 candidates instead of 4, then rerank:
+
+   ScoringModel reranker = new OnnxScoringModel(
+        "models/model.onnx", new OnnxScoringModel.... /* constructor/options differ by version:
+        check the LangChain4j docs "ONNX Scoring (Reranking)" page for your version */);
+
+   and in RagAgent, after retriever.retrieve(...):
+   var aggregator = ReRankingContentAggregator.builder().scoringModel(reranker).minScore(0.1).maxResults(4).build();
+   hits = aggregator.aggregate(Map.of(Query.from(question), List.of(hits)));

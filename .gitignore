@@ -1,0 +1,36 @@
+# secrets
+.env
+
+# build output
+target/
+node_modules/
+dist/
+
+# models
+models/*
+!models/.gitkeep
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# generated evaluation results and logs
+evaluation/ragas_results.csv
+evaluation/ragas_v*.csv
+evaluation/summary.txt
+logs.txt
+*.log
+
+# editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# documents (copyrighted PDFs)
+data/ingredients/*
+data/scientific_articles/*
+data/skin_types/*
+data/skincare_routines/*
+!data/**/.gitkeep

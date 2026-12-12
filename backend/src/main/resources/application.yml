@@ -1,0 +1,31 @@
+server:
+  port: 8080
+  tomcat:
+    connection-timeout: 120s
+
+db:
+  host: ${DB_HOST:localhost}
+  port: ${DB_PORT:5432}
+  name: ${DB_NAME:cosmetic}
+  user: ${DB_USER:cosmetic}
+  password: ${DB_PASSWORD:cosmetic}
+
+spring:
+  datasource:
+    url: jdbc:postgresql://${db.host}:${db.port}/${db.name}
+    username: ${db.user}
+    password: ${db.password}
+
+# Any OpenAI-compatible API works (OpenAI, Mistral, Groq, Ollama at http://localhost:11434/v1 ...)
+llm:
+  api-key: ${LLM_API_KEY:changeme}
+  base-url: ${LLM_BASE_URL:https://api.openai.com/v1}
+  model: ${LLM_MODEL:gpt-4o-mini}
+
+rag:
+  data-dir: ${DATA_DIR:../data}
+  ingest-on-start: ${INGEST_ON_START:true}
+  max-results: 4
+  min-score: 0.25
+  chunk-size: 800
+  chunk-overlap: 100

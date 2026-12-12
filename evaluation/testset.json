@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What are the benefits of niacinamide in skincare?",
+    "reference": "Niacinamide helps regulate oil, strengthens the skin barrier and improves uneven skin tone.",
+    "expected_source": "Niacinamide"
+  },
+  {
+    "question": "What role does vitamin C play in skin health?",
+    "reference": "Vitamin C is an antioxidant that supports collagen production and helps protect skin from oxidative damage.",
+    "expected_source": "Vitamin_C"
+  },
+  {
+    "question": "What is hyaluronic acid used for in skin care?",
+    "reference": "Hyaluronic acid attracts and holds water in the skin, providing hydration.",
+    "expected_source": "hyaluronic"
+  },
+  {
+    "question": "What should people with sensitive skin know about skincare products?",
+    "reference": "Sensitive skin reacts easily to ingredients such as fragrances, so gentle products and patch testing are advised.",
+    "expected_source": "Sensitive_skin"
+  },
+  {
+    "question": "What skincare routine fits each skin type?",
+    "reference": "Routines are adapted to the skin type, for example lighter products for oily skin and richer moisturizers for dry skin.",
+    "expected_source": "Skincare_Routines_By_Skin_Type"
+  }
+]
