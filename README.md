@@ -14,7 +14,7 @@ Re-index after adding files: `curl -X POST http://localhost:3000/api/admin/inges
 ## Run without Docker for the backend/frontend
 ```
 docker compose up db
-cd backend && LLM_API_KEY=... mvn spring-boot:run      # needs Java 21
+cd backend && LLM_API_KEY=... mvn spring-boot:run      # needs Java 17 or more
 cd frontend && npm install && npm run dev               # http://localhost:5173
 ```
 
